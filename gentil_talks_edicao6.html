@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gentil Talks — Edição 6 | China 2026: Novas Regras de Comércio Exterior e Transporte Marítimo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #0a0a0a;
+      --dark:    #111111;
+      --card:    #181818;
+      --border:  #2a2a2a;
+      --gold:    #c9a84c;
+      --gold-lt: #e2c97e;
+      --white:   #f5f0e8;
+      --grey:    #8a8a8a;
+      --light:   #d0ccc4;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    /* ── MASTHEAD ── */
+    .masthead {
+      background: var(--black);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .masthead-meta {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: var(--grey);
+      text-transform: uppercase;
+      padding: 22px 0 16px;
+    }
+
+    .masthead-logo {
+      display: block;
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      line-height: 0;
+    }
+
+    .masthead-logo img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .edition-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      margin-top: 4px;
+      border-top: 1px solid var(--border);
+    }
+
+    .edition-bar span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: var(--grey);
+      text-transform: uppercase;
+    }
+
+    .edition-bar .edition-num {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 56px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-kicker {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-kicker::before {
+      content: '';
+      display: inline-block;
+      width: 32px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--white);
+      margin-bottom: 24px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 300;
+      color: var(--light);
+      line-height: 1.65;
+      max-width: 660px;
+    }
+
+    /* ── SECTION ── */
+    .section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header { margin-bottom: 32px; }
+
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.25;
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+      margin-top: 14px;
+    }
+
+    .subsection-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.3;
+      margin: 44px 0 16px;
+    }
+
+    .subsection-title::after {
+      content: '';
+      display: block;
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+      margin-top: 10px;
+    }
+
+    /* ── BODY TEXT ── */
+    .body-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: var(--light);
+      line-height: 1.85;
+      margin-bottom: 20px;
+    }
+
+    .body-text strong { color: var(--white); font-weight: 600; }
+    .body-text em { color: var(--gold-lt); }
+
+    /* ── ARTICLE TAG ── */
+    .article-tag {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--black);
+      background: var(--gold);
+      padding: 4px 10px;
+      margin-bottom: 12px;
+    }
+
+    /* ── CALLOUT BOX ── */
+    .callout {
+      border-left: 3px solid var(--gold);
+      padding: 20px 24px;
+      background: #141414;
+      margin: 32px 0;
+    }
+
+    .callout p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      font-style: italic;
+      color: var(--gold-lt);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* ── HIGHLIGHT CARD ── */
+    .highlight-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--gold);
+      padding: 28px 32px;
+      margin: 32px 0;
+    }
+
+    .highlight-card h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      color: var(--gold);
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .highlight-card p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px;
+      color: var(--light);
+      line-height: 1.8;
+      margin-bottom: 10px;
+    }
+
+    .highlight-card p:last-child { margin-bottom: 0; }
+
+    /* ── BULLETED LIST ── */
+    .bullet-list {
+      list-style: none;
+      margin: 20px 0 24px 0;
+      padding: 0;
+    }
+
+    .bullet-list li {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: var(--light);
+      padding: 8px 0 8px 28px;
+      position: relative;
+      line-height: 1.7;
+      border-bottom: 1px solid #1c1c1c;
+    }
+
+    .bullet-list li:last-child { border-bottom: none; }
+
+    .bullet-list li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .bullet-list li strong { color: var(--white); }
+
+    /* ── NUMBERED STEPS ── */
+    .steps { list-style: none; margin: 32px 0; padding: 0; counter-reset: steps; }
+
+    .steps li {
+      counter-increment: steps;
+      padding: 24px 24px 24px 72px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .steps li:last-child { border-bottom: none; }
+
+    .steps li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 20px;
+      top: 22px;
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--gold);
+      opacity: 0.6;
+      line-height: 1;
+    }
+
+    .steps li h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .steps li p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px;
+      color: var(--light);
+      line-height: 1.8;
+      margin-bottom: 10px;
+    }
+
+    .steps li p:last-child { margin-bottom: 0; }
+
+    .steps li .code-clause {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      color: var(--gold-lt);
+      background: #141414;
+      border-left: 2px solid var(--gold);
+      padding: 10px 16px;
+      margin: 12px 0;
+      line-height: 1.6;
+      font-style: italic;
+    }
+
+    /* ── PROFILE TABLE ── */
+    .profile-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 32px 0;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+    }
+
+    .profile-table thead tr {
+      background: #1e1e1e;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .profile-table thead th {
+      padding: 14px 16px;
+      text-align: left;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 11px;
+    }
+
+    .profile-table tbody tr { border-bottom: 1px solid var(--border); }
+    .profile-table tbody tr:hover { background: #141414; }
+
+    .profile-table tbody td {
+      padding: 14px 16px;
+      color: var(--light);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+
+    .profile-table tbody td:first-child {
+      color: var(--white);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    /* ── DIVIDER ── */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 44px 0;
+    }
+
+    .divider::before, .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .divider-diamond {
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    /* ── AUTHOR CARD ── */
+    .author-card {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin: 52px 0 0;
+    }
+
+    .author-photo {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--gold);
+      flex-shrink: 0;
+      filter: grayscale(15%);
+    }
+
+    .author-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .author-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .author-bio {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 16px;
+      color: var(--grey);
+      line-height: 1.65;
+    }
+
+    /* ── CTA ── */
+    .cta-block {
+      background: #111;
+      border: 1px solid var(--border);
+      padding: 52px 40px;
+      text-align: center;
+      margin-top: 52px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-block::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .cta-block::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .cta-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .cta-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+
+    .cta-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: var(--grey);
+      max-width: 540px;
+      margin: 0 auto 28px;
+      line-height: 1.75;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 14px 44px;
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .cta-btn:hover { background: var(--gold); color: var(--black); }
+
+    /* ── FOOTER ── */
+    .footer {
+      padding: 40px 0 20px;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      margin-top: 52px;
+    }
+
+    .footer-brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 22px;
+      color: var(--grey);
+      margin-bottom: 8px;
+    }
+
+    .footer-brand span {
+      color: var(--gold);
+      font-style: normal;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+    }
+
+    .footer-rule {
+      width: 40px;
+      height: 1px;
+      background: var(--border);
+      margin: 16px auto;
+    }
+
+    .footer-text {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: #444;
+      line-height: 1.9;
+    }
+
+    @media (max-width: 600px) {
+      .hero-title { font-size: 28px; }
+      .section-title { font-size: 22px; }
+      .author-card { flex-direction: column; text-align: center; }
+      .cta-block { padding: 36px 20px; }
+      .cta-title { font-size: 22px; }
+      .steps li { padding-left: 56px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <p class="masthead-meta">Gentil Advogados &nbsp;·&nbsp; Direito do Comércio Internacional</p>
+    <div class="masthead-logo">
+      <img src="https://res.cloudinary.com/dssgm6lyn/image/upload/v1759664457/Gentil_Talks_Edi%C3%A7%C3%A3o_5_tgdetl.svg" alt="Gentil Talks" />
+    </div>
+    <div class="edition-bar">
+      <span>27 de Abril de 2026</span>
+      <span class="edition-num">Edição 6</span>
+      <span>Comércio Internacional</span>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-kicker">Análise Especial</p>
+    <h1 class="hero-title">China 2026: novas regras de comércio exterior e transporte marítimo exigem revisão de contratos, B/Ls e controles de compliance</h1>
+    <p class="hero-subtitle">
+      A China promoveu duas alterações legislativas de grande relevância para o comércio internacional: a revisão da sua Lei de Comércio Exterior e a reforma do seu Código Marítimo. As mudanças afetam diretamente exportadores, importadores, tradings, agentes de carga, NVOCCs, operadores logísticos e empresas que mantêm operações com origem, destino ou conexão comercial com a China.
+    </p>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section">
+    <p class="body-text">
+      Mais do que uma simples atualização normativa, o novo cenário exige atenção imediata à forma como as operações são estruturadas, documentadas e executadas. Contratos, Conhecimentos de Embarque, bookings, Shipping Instructions, cláusulas de compliance, procedimentos de due diligence e apólices de seguro precisam ser revisados com maior rigor.
+    </p>
+  </section>
+
+  <!-- SECTION 1: FOREIGN TRADE LAW -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-label">Lei de Comércio Exterior</p>
+      <h2 class="section-title">A nova Lei de Comércio Exterior da China</h2>
+    </div>
+
+    <p class="body-text">
+      A revisão da <strong>Foreign Trade Law</strong> foi aprovada em 27 de dezembro de 2025 e entrou em vigor em <strong>1º de março de 2026</strong>.
+    </p>
+
+    <p class="body-text">
+      A nova lei amplia o papel da política comercial chinesa como instrumento de desenvolvimento econômico, proteção de interesses estratégicos, segurança nacional, controle de mercado e resposta a medidas estrangeiras consideradas discriminatórias ou lesivas aos interesses da China.
+    </p>
+
+    <p class="body-text">A legislação passa a combinar três eixos centrais:</p>
+
+    <ul class="bullet-list">
+      <li>abertura seletiva e promoção do comércio exterior;</li>
+      <li>proteção da soberania, segurança e interesses de desenvolvimento nacional;</li>
+      <li>fortalecimento dos mecanismos de fiscalização, controle e responsabilização.</li>
+    </ul>
+
+    <p class="body-text">
+      Para empresas estrangeiras, o ponto mais relevante é que operações com a China passam a exigir uma leitura mais ampla de compliance comercial. Não basta avaliar preço, produto, prazo e fornecedor. Será cada vez mais importante verificar licenças, listas restritivas, controles de exportação, sanções, contramedidas e a situação regulatória das partes envolvidas.
+    </p>
+
+    <h3 class="subsection-title">Contramedidas e riscos para operadores estrangeiros</h3>
+
+    <p class="body-text">
+      Um dos aspectos mais sensíveis da nova lei é o reforço do poder do governo chinês para aplicar <strong>contramedidas contra entidades e indivíduos estrangeiros</strong>.
+    </p>
+
+    <p class="body-text">
+      A legislação permite a adoção de medidas restritivas contra pessoas ou organizações estrangeiras que prejudiquem a soberania, a segurança ou os interesses de desenvolvimento da China, interrompam transações normais com empresas chinesas ou adotem medidas discriminatórias que causem prejuízo relevante a pessoas ou organizações chinesas.
+    </p>
+
+    <p class="body-text">
+      Esse regime se conecta ao sistema chinês de listas restritivas e à <strong>Unreliable Entity List (UEL)</strong>, que pode gerar restrições relevantes para empresas estrangeiras em operações de importação, exportação e relacionamento comercial com a China.
+    </p>
+
+    <div class="callout">
+      <p>A lei não mira apenas a empresa diretamente sujeita à medida restritiva. Ela também veda que terceiros facilitem a evasão das contramedidas chinesas — alcançando expressamente agenciamento, frete, remessa, despacho aduaneiro, armazenagem e serviços de plataforma de terceiros.</p>
+    </div>
+
+    <p class="body-text">
+      As penalidades podem incluir ordem de correção, confisco dos ganhos ilícitos, multas, restrição temporária ao exercício de atividades de comércio exterior e, em casos graves, <strong>responsabilidade criminal</strong>.
+    </p>
+
+    <p class="body-text">
+      Por isso, agentes de carga, NVOCCs, tradings, despachantes aduaneiros, armazéns e demais operadores logísticos devem tratar a verificação de parceiros e operações envolvendo a China como uma etapa formal do processo comercial e operacional.
+    </p>
+
+    <h3 class="subsection-title">Pontos de atenção por perfil de empresa</h3>
+
+    <table class="profile-table">
+      <thead>
+        <tr>
+          <th>Perfil</th>
+          <th>Ponto de atenção</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Exportadores brasileiros</td>
+          <td>Verificar, antes de cada operação, se compradores, intermediários e demais partes envolvidas não estão sujeitos a restrições, contramedidas ou impedimentos regulatórios relevantes.</td>
+        </tr>
+        <tr>
+          <td>Importadores e tradings</td>
+          <td>Monitorar se fornecedores, fabricantes, vendedores, intermediários ou prestadores chineses possuem licenças aplicáveis e não estão vinculados a listas restritivas ou controles especiais.</td>
+        </tr>
+        <tr>
+          <td>Agentes de carga e NVOCCs</td>
+          <td>Revisar contratos, cadastros e procedimentos internos para reduzir o risco de serem interpretados como facilitadores de operações restritas.</td>
+        </tr>
+        <tr>
+          <td>Despachantes, armazéns e operadores logísticos</td>
+          <td>Documentar melhor os processos de triagem, cadastro e validação comercial, especialmente em operações sensíveis ou com partes desconhecidas.</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </section>
+
+  <div class="divider"><div class="divider-diamond"></div></div>
+
+  <!-- SECTION 2: MARITIME CODE -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-label">Código Marítimo</p>
+      <h2 class="section-title">O novo Código Marítimo Chinês</h2>
+    </div>
+
+    <p class="body-text">
+      Em paralelo à reforma comercial, a China aprovou a <strong>primeira revisão substancial do seu Código Marítimo desde 1993</strong>. O novo texto entrará em vigor em <strong>1º de maio de 2026</strong>.
+    </p>
+
+    <p class="body-text">
+      As alterações afetam contratos de transporte marítimo, Conhecimentos de Embarque, responsabilidade de transportadores, responsabilidade de shippers, documentos eletrônicos, transporte doméstico e internacional, poluição por óleo e regras de aplicação da lei chinesa a contratos internacionais.
+    </p>
+
+    <p class="body-text">
+      Do ponto de vista das empresas brasileiras, dois dispositivos merecem atenção especial: o <strong>Artigo 295</strong> e o <strong>Artigo 93</strong>.
+    </p>
+
+    <!-- ART. 295 -->
+    <div class="article-tag" style="margin-top: 40px;">Artigo 295</div>
+    <h3 class="subsection-title" style="margin-top: 12px;">Aplicação obrigatória da lei chinesa em contratos com porto chinês</h3>
+
+    <p class="body-text">
+      O Artigo 295 estabelece que <strong>contratos internacionais de transporte marítimo de mercadorias com porto de carregamento ou descarga situado na China</strong> estarão sujeitos à aplicação do Capítulo IV do Código Marítimo Chinês.
+    </p>
+
+    <p class="body-text">
+      O impacto prático é relevante. Cláusulas tradicionais de eleição de lei estrangeira — especialmente cláusulas de lei inglesa utilizadas em B/Ls de armadores internacionais — poderão não prevalecer perante tribunais chineses quando o contrato estiver dentro do campo de aplicação do novo dispositivo.
+    </p>
+
+    <div class="callout">
+      <p>Isso não significa que toda cláusula de lei estrangeira ou arbitragem internacional será irrelevante em qualquer jurisdição. A análise dependerá do foro, da cláusula compromissória, da sede da arbitragem, da natureza da disputa, dos ativos envolvidos e das regras aplicáveis ao reconhecimento e execução da decisão.</p>
+    </div>
+
+    <p class="body-text">
+      Ainda assim, o risco jurídico é concreto: em disputas conectadas à China — especialmente quando submetidas a tribunais chineses ou quando houver necessidade de execução na China — a aplicação obrigatória do Capítulo IV tende a alterar a estratégia contratual, processual e probatória das partes.
+    </p>
+
+    <p class="body-text">
+      Empresas brasileiras que exportam para a China, importam da China ou atuam em operações com porto chinês devem revisar seus contratos de transporte, B/Ls, bookings, cartas de instrução e cláusulas de eleição de lei, foro e arbitragem.
+    </p>
+
+    <!-- ART. 93 -->
+    <div class="article-tag" style="margin-top: 48px;">Artigo 93</div>
+    <h3 class="subsection-title" style="margin-top: 12px;">Cargas não retiradas no destino e responsabilidade do shipper</h3>
+
+    <p class="body-text">
+      O Artigo 93 trata das <strong>mercadorias não retiradas no porto de descarga</strong>. A regra prevê que, se ninguém retirar a carga no porto de destino, o comandante poderá descarregá-la em armazém ou outro local adequado, e os custos e riscos decorrentes poderão ser atribuídos ao shipper, desde que haja notificação tempestiva.
+    </p>
+
+    <p class="body-text">
+      Há, contudo, uma distinção importante: se o consignee já tiver exercido direitos sob o contrato de transporte (o que pode ocorrer mesmo antes da saída das cargas do POL) e, posteriormente, atrasar ou recusar a retirada da mercadoria, os custos e riscos deverão recair sobre o próprio consignee.
+    </p>
+
+    <p class="body-text">Esse ponto é especialmente sensível porque poderá gerar discussões sobre quem deve ser considerado <em>shipper</em> para fins de responsabilidade:</p>
+
+    <ul class="bullet-list">
+      <li>o shipper contratual (que pode ser o próprio consignee, diretamente ou por meio de terceiros — que eventualmente pode ser o shipper documental);</li>
+      <li>o shipper documental indicado no B/L;</li>
+      <li>o actual shipper;</li>
+      <li>o agente de carga indicado por razões operacionais ou aduaneiras;</li>
+      <li>o NVOCC que figura no Master B/L;</li>
+      <li>o exportador que aparece na cadeia documental, mas não contratou o frete;</li>
+      <li>o intermediário que atuou apenas em nome de terceiro.</li>
+    </ul>
+
+    <p class="body-text">
+      <strong>A distinção é essencial.</strong> Em operações FOB, por exemplo, o exportador normalmente não contrata o transporte internacional e transfere riscos conforme o INCOTERM aplicável. Ainda assim, se o seu nome ou o nome de um agente brasileiro constar de forma inadequada no B/L, poderá surgir discussão sobre eventual responsabilidade por custos de destino, inclusive demurrage, armazenagem e outras despesas decorrentes de abandono de carga.
+    </p>
+
+    <p class="body-text">
+      Portanto, o problema não está apenas no INCOTERM. Está na combinação entre contrato de compra e venda, booking, Shipping Instructions, Master B/L, House B/L, cadeia documental e conduta efetiva de cada parte. Chama atenção que o Artigo 93 trata o consignee como uma parte distante do contrato de transporte, quando se sabe que ele pode ser o contratante direto, e, mesmo não sendo a parte que faça a reserva, tem relação direta com a cadeia de transporte e dela se beneficia.
+    </p>
+
+    <div class="highlight-card">
+      <h4>Risco específico para agentes de carga e NVOCCs</h4>
+      <p>Agentes de carga e NVOCCs que figuram como shippers em Master B/Ls podem estar particularmente expostos ao novo regime. O risco é maior quando:</p>
+      <ul class="bullet-list" style="margin: 12px 0;">
+        <li>o agente aparece como shipper (por convenção documental, já que não é o proprietário da mercadoria);</li>
+        <li>o frete foi contratado pelo importador ou pelo agente de destino, mas o agente brasileiro consta no B/L;</li>
+        <li>não há cláusulas claras de atuação como agente;</li>
+        <li>o contrato de agenciamento internacional não delimita responsabilidades;</li>
+        <li>o House B/L, o Master B/L e o booking apresentam informações inconsistentes;</li>
+        <li>não é feito acompanhamento próximo da liberação das cargas e devolução dos contêineres;</li>
+        <li>a carga é abandonada no destino e o armador busca recuperar custos de demurrage e armazenagem.</li>
+      </ul>
+      <p>Nesses casos, a discussão poderá envolver não apenas a letra do Artigo 93, mas também a prova da função efetivamente exercida pelo agente, a estrutura contratual da operação, a identificação do verdadeiro contratante do transporte e a conduta das partes antes e depois da chegada da carga ao destino.</p>
+      <p>A revisão da forma como a empresa é nomeada nos B/Ls, bookings e Shipping Instructions deve ser tratada como medida prioritária.</p>
+    </div>
+
+    <h3 class="subsection-title">Outras mudanças relevantes no Código Marítimo Chinês</h3>
+
+    <ul class="bullet-list">
+      <li><strong>Unificação entre transporte doméstico e internacional:</strong> O Capítulo IV passa a abranger também o transporte marítimo entre portos chineses, superando a separação histórica entre transporte doméstico e internacional.</li>
+      <li><strong>Ampliação do conceito de transportador efetivo:</strong> A reforma atualiza a definição de actual carrier, com potenciais reflexos sobre operadores, intermediários e prestadores envolvidos na execução material do transporte.</li>
+      <li><strong>Reconhecimento dos documentos eletrônicos:</strong> Os registros eletrônicos de transporte passam a receber tratamento legal mais robusto, com efeitos jurídicos equivalentes aos documentos físicos, desde que atendidos os requisitos legais de integridade, rastreabilidade, identificação do emissor e comprovação da identidade do titular.</li>
+      <li><strong>Responsabilidade por poluição por óleo:</strong> O novo Código inclui disciplina específica sobre responsabilidade por danos decorrentes de poluição por óleo, com regras relacionadas a seguro obrigatório e mecanismos de compensação.</li>
+      <li><strong>Contramedidas marítimas:</strong> O Código também prevê base legal para que a China adote medidas correspondentes caso entenda que medidas discriminatórias ou restritivas foram impostas contra o transporte marítimo ou a construção naval chinesa.</li>
+    </ul>
+
+  </section>
+
+  <div class="divider"><div class="divider-diamond"></div></div>
+
+  <!-- SECTION 3: O QUE FAZER AGORA -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-label">Orientação Prática</p>
+      <h2 class="section-title">O que fazer agora</h2>
+    </div>
+
+    <p class="body-text">
+      O novo arcabouço regulatório chinês exige revisão imediata de documentos, contratos e procedimentos operacionais. Empresas brasileiras que operam com a China devem priorizar quatro frentes.
+    </p>
+
+    <ol class="steps">
+      <li>
+        <h4>Reforçar a due diligence de parceiros chineses</h4>
+        <p>Antes de cada operação, é recomendável verificar se compradores, fornecedores, intermediários e prestadores envolvidos possuem licenças aplicáveis, não constam em listas restritivas e não estão sujeitos a contramedidas comerciais.</p>
+        <p>Essa análise não deve ser feita apenas no início do relacionamento. Em operações com a China, a verificação precisa ser periódica, documentada e integrada ao procedimento comercial da empresa.</p>
+      </li>
+      <li>
+        <h4>Revisar B/Ls, bookings e contratos de agenciamento</h4>
+        <p>Agentes de carga e NVOCCs devem revisar cuidadosamente a forma como aparecem nos Conhecimentos de Embarque, Shipping Instructions, bookings, contratos de agenciamento e documentos operacionais.</p>
+        <p>Quando a empresa atuar apenas como intermediária, essa condição deve estar expressamente documentada. Sempre que aplicável, recomenda-se avaliar o uso de redações que indiquem a atuação como agente, tais como:</p>
+        <div class="code-clause">"as agent only, on behalf of [nome da parte representada]"</div>
+        <p>ou</p>
+        <div class="code-clause">"acting on behalf of [shipper/consignee/principal], without assuming title to or responsibility for the cargo beyond the expressly agreed scope."</div>
+        <p>A redação deve ser ajustada caso a caso, conforme a função efetiva da empresa na operação. A cláusula não deve ser usada de forma automática se não refletir a realidade operacional.</p>
+      </li>
+      <li>
+        <h4>Revisar cláusulas de lei aplicável, foro e arbitragem</h4>
+        <p>Contratos de longo prazo, B/Ls, termos de serviço e condições gerais de negócio devem ser revisados à luz do Artigo 295.</p>
+        <p>A cláusula de lei inglesa ou de outro país pode continuar sendo relevante em determinados contextos, especialmente conforme a jurisdição ou a sede arbitral escolhida. Porém, poderá enfrentar limitações relevantes quando a disputa estiver conectada a porto chinês, for analisada por tribunais chineses ou depender de execução na China.</p>
+        <p>A revisão deve considerar não apenas a lei aplicável, mas também foro, arbitragem, local da arbitragem, idioma, regras de prova, execução da decisão e risco de conflito entre jurisdições.</p>
+      </li>
+      <li>
+        <h4>Revisar apólices de seguro</h4>
+        <p>Agentes de carga, NVOCCs, tradings e operadores logísticos devem verificar se suas apólices de responsabilidade civil, E&amp;O e demais coberturas específicas abrangem os seguintes riscos:</p>
+        <ul class="bullet-list" style="margin-top: 12px;">
+          <li>cargas abandonadas;</li>
+          <li>demurrage e detention;</li>
+          <li>armazenagem no destino;</li>
+          <li>responsabilidade por atuação como shipper documental;</li>
+          <li>custos decorrentes de contramedidas comerciais;</li>
+          <li>falhas de compliance em operações internacionais.</li>
+        </ul>
+        <p style="margin-top: 14px;">Essa revisão deve ser feita antes que o problema surja, pois muitos riscos operacionais podem estar excluídos ou condicionados ao cumprimento de requisitos específicos de documentação, mitigação de perdas e comunicação tempestiva à seguradora.</p>
+      </li>
+    </ol>
+
+  </section>
+
+  <div class="divider"><div class="divider-diamond"></div></div>
+
+  <!-- CONCLUSÃO -->
+  <section class="section">
+    <div class="section-header">
+      <p class="section-label">Conclusão</p>
+      <h2 class="section-title">Uma tendência clara</h2>
+    </div>
+
+    <p class="body-text">
+      A reforma da Lei de Comércio Exterior e do Código Marítimo Chinês confirma uma tendência clara: <strong>operações internacionais com a China passarão a exigir maior controle jurídico, documental e regulatório</strong>.
+    </p>
+
+    <p class="body-text">
+      Para empresas brasileiras, o risco não está apenas em vender para a China ou comprar da China. Está em como a operação é estruturada, quem aparece nos documentos, quais cláusulas regem o contrato, quais controles de compliance foram realizados e como cada parte consegue provar sua real função na cadeia logística.
+    </p>
+
+    <p class="body-text">
+      Exportadores, importadores, agentes de carga, NVOCCs e tradings devem tratar esse tema como prioridade estratégica.
+    </p>
+
+    <div class="callout">
+      <p>A recomendação imediata é revisar contratos, B/Ls, bookings, Shipping Instructions, cláusulas de compliance, apólices de seguro e procedimentos internos de due diligence para reduzir riscos de responsabilização indevida e aumentar a segurança jurídica das operações envolvendo a China.</p>
+    </div>
+    <p class="body-text">A GENTIL ADVOGADOS está à disposição para apoiar nossos clientes e parceiros.</p>
+  </section>
+
+  <!-- AUTHOR -->
+  <div class="author-card">
+    <img class="author-photo" src="https://res.cloudinary.com/dssgm6lyn/image/upload/v1760310596/fabio-por-bernardo-coelho-36__2_kbtjco.jpg" alt="Dr. Fábio Gentil" />
+    <div>
+      <p class="author-name">Dr. Fábio Gentil</p>
+      <p class="author-title">Advogado &nbsp;·&nbsp; Gentil Advogados</p>
+      <p class="author-bio">Especialista em Direito do Comércio Internacional, Direito Marítimo e Logística Internacional. Assessora exportadores, importadores, agentes de carga e tradings em contratos internacionais, disputas com armadores e conformidade regulatória.</p>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-block">
+    <p class="cta-label">Gentil Advogados</p>
+    <h3 class="cta-title">Sua operação com a China<br/>está adequada ao novo cenário?</h3>
+    <p class="cta-text">A equipe do Gentil Advogados está disponível para análise jurídica, contratual e operacional dos novos riscos impostos pela legislação chinesa.</p>
+    <a href="mailto:contato@gentiladvogados.com.br" class="cta-btn">Entre em Contato</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-brand">
+      Gentil &nbsp;<span>TALKS</span>
+    </div>
+    <div class="footer-rule"></div>
+    <p class="footer-text">
+      © 2026 Gentil Advogados &nbsp;·&nbsp; Todos os direitos reservados<br/>
+      Esta newsletter tem caráter informativo e não constitui aconselhamento jurídico.<br/>
+      Para orientação específica sobre sua operação, consulte nossos especialistas.
+    </p>
+  </footer>
+
+</div><!-- /wrapper -->
+
+</body>
+</html>
